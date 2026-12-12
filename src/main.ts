@@ -78,7 +78,11 @@ document.querySelectorAll(".mobile-link").forEach((link) => {
 });
 
 window.addEventListener("resize", () => {
-  if (window.innerWidth >= 768) setMenu(false);
+  if (window.innerWidth >= 900) setMenu(false);
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") setMenu(false);
 });
 
 // Reveal on scroll

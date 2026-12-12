@@ -122,7 +122,7 @@
           <button
             type="button"
             id="menu-btn"
-            class="icon-btn md:hidden"
+            class="icon-btn menu-btn"
             aria-expanded="false"
             aria-controls="mobile-menu"
             aria-label="打开菜单"
@@ -162,7 +162,7 @@
         </div>
       </div>
 
-      <div id="mobile-menu" class="mobile-menu hidden md:hidden">
+      <div id="mobile-menu" class="mobile-menu hidden">
         <nav aria-label="移动端导航" class="wrap flex flex-col gap-1 py-4">
           <a href="#features" class="mobile-link">功能特性</a>
           <a href="#providers" class="mobile-link">提供商</a>
@@ -176,6 +176,7 @@
             class="mobile-link"
             >GitHub</a
           >
+          <a href="#quickstart" class="mobile-link btn btn-primary mt-2 w-full">立即开始</a>
         </nav>
       </div>
     </header>
@@ -1359,7 +1360,21 @@ export OPENAI_MODEL=gpt-4o"
           class="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/[0.06] pt-6 text-[0.6875rem] md:flex-row"
         >
           <p>© 2026 OpenClaude. 独立社区项目，与 Anthropic 无关联。</p>
-          <p class="text-neutral-600">"Claude" 与 "Claude Code" 是 Anthropic PBC 的商标。</p>
+          <div class="flex items-center gap-5">
+            <p class="text-neutral-500">"Claude" 与 "Claude Code" 是 Anthropic PBC 的商标。</p>
+            <a href="#top" class="top-link">
+              回到顶部
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M12 19V5m-6 6 6-6 6 6"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+          </div>
         </div>
       </div>
     </footer>

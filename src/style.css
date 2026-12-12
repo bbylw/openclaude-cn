@@ -44,6 +44,58 @@ html {
   scroll-behavior: smooth;
 }
 
+/* long code / URLs must never widen the page on mobile */
+.code-window pre,
+pre {
+  overflow-x: auto;
+}
+
+.code-window pre code {
+  display: block;
+  width: max-content;
+  min-width: 100%;
+}
+
+/* grid items must be allowed to shrink below their code content */
+.grid > * {
+  min-width: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .gradient-text {
+    animation: none;
+  }
+  .feature-card:hover {
+    transform: none;
+  }
+}
+
+/* anchor offset for sticky header */
+section[id],
+footer[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* visible keyboard focus */
+:focus-visible {
+  outline: 2px solid #2f6bff;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* honor safe areas on notched phones */
+.nav-blur {
+  padding-top: env(safe-area-inset-top);
+}
+
 body {
   background: #fafafa;
   color: #0a0a0a;

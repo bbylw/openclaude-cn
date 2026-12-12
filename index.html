@@ -8,7 +8,7 @@
     <link rel="canonical" href="https://openclaude.ndjp.net/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="OpenClaude 中文站" />
+    <meta property="og:site_name" content="OpenClaude" />
     <meta property="og:title" content="openclaude — 开源编程智能体 CLI，支持任意模型" />
     <meta
       property="og:description"
@@ -82,7 +82,6 @@
             </svg>
           </span>
           <span class="brand-name">OpenClaude</span>
-          <span class="brand-tag">中文站</span>
         </a>
 
         <nav class="nav-links" aria-label="主导航">
@@ -1188,7 +1187,7 @@ export OPENAI_MODEL=gpt-4o"
     <footer class="footer">
       <div class="wrap py-14">
         <div class="footer-grid">
-          <div class="col-span-2 md:col-span-1">
+          <div class="footer-brand">
             <div class="flex items-center gap-2.5">
               <span class="brand-mark" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
@@ -1207,28 +1206,57 @@ export OPENAI_MODEL=gpt-4o"
             <p class="mt-4 max-w-xs text-sm leading-relaxed">
               面向云端和本地模型的开源编程智能体 CLI。
             </p>
-            <a
-              href="https://www.npmjs.com/package/@twigpine/openclaude"
-              target="_blank"
-              rel="noopener"
-              class="mt-5 inline-flex items-center gap-1.5 font-mono text-[0.6875rem] text-neutral-500 hover:text-white"
-            >
-              @twigpine/openclaude
-              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <path
-                  d="M7 17 17 7m0 0H8m9 0v9"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-            </a>
+            <div class="footer-icons">
+              <a
+                href="https://github.com/Twigpine/openclaude"
+                target="_blank"
+                rel="noopener"
+                class="footer-icon"
+                aria-label="GitHub"
+              >
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.27-1.69-1.27-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.96 10.96 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.26 5.69.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56C20.71 21.39 24 17.08 24 12c0-6.35-5.15-11.5-11.5-11.5z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="https://www.npmjs.com/package/@twigpine/openclaude"
+                target="_blank"
+                rel="noopener"
+                class="footer-icon"
+                aria-label="npm 包"
+              >
+                <span class="font-mono text-[0.625rem] font-medium tracking-tight">npm</span>
+              </a>
+              <a
+                href="https://openclaude.twigpine.com/docs/"
+                target="_blank"
+                rel="noopener"
+                class="footer-icon"
+                aria-label="官方文档"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Zm16 0A2.5 2.5 0 0 0 17.5 3H12v16h5.5a2.5 2.5 0 0 1 2.5 2.5v-16Z"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </a>
+            </div>
           </div>
 
-          <div>
+          <div class="footer-col">
             <h4>文档</h4>
-            <ul class="space-y-2.5 text-sm">
+            <ul class="footer-links">
               <li>
                 <a
                   href="https://github.com/Twigpine/openclaude/blob/main/docs/non-technical-setup.md"
@@ -1272,12 +1300,12 @@ export OPENAI_MODEL=gpt-4o"
             </ul>
           </div>
 
-          <div>
+          <div class="footer-col">
             <h4>资源</h4>
-            <ul class="space-y-2.5 text-sm">
+            <ul class="footer-links">
               <li>
                 <a href="https://github.com/Twigpine/openclaude" target="_blank" rel="noopener"
-                  >GitHub 仓库</a
+                  >GitHub</a
                 >
               </li>
               <li>
@@ -1317,9 +1345,9 @@ export OPENAI_MODEL=gpt-4o"
             </ul>
           </div>
 
-          <div>
+          <div class="footer-col">
             <h4>社区</h4>
-            <ul class="space-y-2.5 text-sm">
+            <ul class="footer-links">
               <li>
                 <a
                   href="https://github.com/Twigpine/openclaude/discussions"
@@ -1360,8 +1388,10 @@ export OPENAI_MODEL=gpt-4o"
           class="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/[0.06] pt-6 text-[0.6875rem] md:flex-row"
         >
           <p>© 2026 OpenClaude. 独立社区项目，与 Anthropic 无关联。</p>
-          <div class="flex items-center gap-5">
-            <p class="text-neutral-500">"Claude" 与 "Claude Code" 是 Anthropic PBC 的商标。</p>
+          <div class="flex flex-col items-center gap-3 sm:flex-row sm:gap-5">
+            <p class="text-center text-neutral-500">
+              "Claude" 与 "Claude Code" 是 Anthropic PBC 的商标。
+            </p>
             <a href="#top" class="top-link">
               回到顶部
               <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true">

@@ -2,7 +2,7 @@
   "name": "openclaude-cn",
   "version": "1.0.0",
   "private": true,
-  "description": "OpenClaude 中文站 — 同步自 Twigpine/openclaude 与官方文档站",
+  "description": "OpenClaude — 开源编程智能体 CLI，同步自 Twigpine/openclaude 与官方文档站",
   "type": "module",
   "scripts": {
     "dev": "vp dev",

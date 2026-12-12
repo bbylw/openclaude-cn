@@ -95,3 +95,34 @@ const io = new IntersectionObserver(
 );
 
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+/* ---------- header elevation on scroll ---------- */
+const header = document.getElementById("site-header");
+const onScroll = (): void => {
+  header?.classList.toggle("is-scrolled", window.scrollY > 8);
+};
+onScroll();
+window.addEventListener("scroll", onScroll, { passive: true });
+
+/* ---------- active nav link ---------- */
+const navLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>(".nav-link"));
+const sections = navLinks
+  .map((link) => document.querySelector<HTMLElement>(link.getAttribute("href") ?? ""))
+  .filter((el): el is HTMLElement => Boolean(el));
+
+if (sections.length) {
+  const spy = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach((link) => {
+          const active = link.getAttribute("href") === `#${entry.target.id}`;
+          if (active) link.setAttribute("aria-current", "true");
+          else link.removeAttribute("aria-current");
+        });
+      });
+    },
+    { rootMargin: "-45% 0px -50% 0px" },
+  );
+  sections.forEach((section) => spy.observe(section));
+}

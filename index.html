@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#2f6bff" />
+    <meta name="theme-color" content="#0a0a0c" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://openclaude.ndjp.net/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -54,128 +54,126 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap"
       rel="stylesheet"
     />
   </head>
-  <body class="font-sans antialiased">
+  <body>
     <a
       href="#main"
-      class="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-neutral-900 focus:text-white focus:text-sm focus:font-semibold"
+      class="sr-only focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-[60] focus:rounded-lg focus:bg-neutral-900 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
       >跳到主要内容</a
     >
-    <!-- ========== NAV ========== -->
-    <header class="sticky top-0 z-50 nav-blur border-b border-black/5">
-      <nav
-        aria-label="主导航"
-        class="max-w-7xl mx-auto px-6 lg:px-8 h-16 flex items-center justify-between"
-      >
-        <a href="#top" class="flex items-center gap-2.5 group">
-          <div
-            class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 via-purple-500 to-pink-500 flex items-center justify-center shadow-lg shadow-brand-500/30 group-hover:scale-105 transition-transform"
-          >
-            <span class="text-white font-bold text-lg">⌘</span>
-          </div>
-          <span class="font-bold text-lg tracking-tight">OpenClaude</span>
+
+    <!-- ========== HEADER ========== -->
+    <header id="site-header" class="site-header">
+      <div class="wrap header-inner">
+        <a href="#top" class="brand" aria-label="OpenClaude 首页">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M8 8.5 11.5 12 8 15.5"
+                stroke="white"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <circle cx="16" cy="15.5" r="1.4" fill="white" />
+            </svg>
+          </span>
+          <span class="brand-name">OpenClaude</span>
+          <span class="brand-tag">中文站</span>
         </a>
-        <div class="hidden md:flex items-center gap-8 text-sm font-medium text-neutral-600">
-          <a href="#features" class="hover:text-neutral-900 transition">功能特性</a>
-          <a href="#providers" class="hover:text-neutral-900 transition">提供商</a>
-          <a href="#quickstart" class="hover:text-neutral-900 transition">快速开始</a>
-          <a href="#grpc" class="hover:text-neutral-900 transition">gRPC</a>
-          <a href="#community" class="hover:text-neutral-900 transition">社区</a>
-        </div>
-        <div class="flex items-center gap-3">
-          <button
-            type="button"
-            id="menu-btn"
-            class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg text-neutral-700 hover:bg-neutral-100 transition"
-            aria-expanded="false"
-            aria-controls="mobile-menu"
-            aria-label="打开菜单"
-          >
-            <svg
-              id="menu-icon-open"
-              class="w-5 h-5"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              viewBox="0 0 24 24"
-            >
-              <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
-            </svg>
-            <svg
-              id="menu-icon-close"
-              class="w-5 h-5 hidden"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              viewBox="0 0 24 24"
-            >
-              <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
-            </svg>
-          </button>
+
+        <nav class="nav-links" aria-label="主导航">
+          <a href="#features" class="nav-link">功能特性</a>
+          <a href="#providers" class="nav-link">提供商</a>
+          <a href="#quickstart" class="nav-link">快速开始</a>
+          <a href="#grpc" class="nav-link">gRPC</a>
+          <a href="#community" class="nav-link">社区</a>
+        </nav>
+
+        <div class="header-actions">
           <a
             href="https://github.com/Twigpine/openclaude"
             target="_blank"
             rel="noopener"
-            class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 text-sm font-medium text-neutral-700 hover:text-neutral-900 transition"
+            class="hidden items-center gap-2 rounded-[10px] px-3 py-2 text-[0.8125rem] font-medium text-neutral-600 transition hover:bg-neutral-100 hover:text-neutral-900 sm:inline-flex"
           >
-            <svg
-              aria-hidden="true"
-              focusable="false"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-              class="w-4 h-4"
-            >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path
                 d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.27-1.69-1.27-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.96 10.96 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.26 5.69.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56C20.71 21.39 24 17.08 24 12c0-6.35-5.15-11.5-11.5-11.5z"
               />
             </svg>
             GitHub
           </a>
-          <a
-            href="#quickstart"
-            class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-neutral-900 text-white text-sm font-semibold hover:bg-neutral-800 transition shadow-sm"
-          >
+          <a href="#quickstart" class="btn btn-primary btn-sm hidden sm:inline-flex">
             立即开始
-            <svg
-              aria-hidden="true"
-              focusable="false"
-              class="w-4 h-4"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.5"
-              viewBox="0 0 24 24"
-            >
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M5 12h13m-5-6 6 6-6 6"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
             </svg>
           </a>
+          <button
+            type="button"
+            id="menu-btn"
+            class="icon-btn md:hidden"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="打开菜单"
+          >
+            <svg
+              id="menu-icon-open"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M4 7h16M4 12h16M4 17h16"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+            <svg
+              id="menu-icon-close"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              class="hidden"
+              aria-hidden="true"
+            >
+              <path
+                d="M6 6l12 12M18 6L6 18"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
         </div>
-      </nav>
-      <div id="mobile-menu" class="hidden md:hidden border-t border-black/5 bg-white/95">
-        <nav
-          aria-label="移动端导航"
-          class="px-6 py-4 flex flex-col gap-1 text-sm font-medium text-neutral-700"
-        >
-          <a href="#features" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-neutral-100"
-            >功能特性</a
-          >
-          <a href="#providers" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-neutral-100"
-            >提供商</a
-          >
-          <a href="#quickstart" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-neutral-100"
-            >快速开始</a
-          >
-          <a href="#grpc" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-neutral-100">gRPC</a>
-          <a href="#community" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-neutral-100"
-            >社区</a
-          >
+      </div>
+
+      <div id="mobile-menu" class="mobile-menu hidden md:hidden">
+        <nav aria-label="移动端导航" class="wrap flex flex-col gap-1 py-4">
+          <a href="#features" class="mobile-link">功能特性</a>
+          <a href="#providers" class="mobile-link">提供商</a>
+          <a href="#quickstart" class="mobile-link">快速开始</a>
+          <a href="#grpc" class="mobile-link">gRPC</a>
+          <a href="#community" class="mobile-link">社区</a>
           <a
             href="https://github.com/Twigpine/openclaude"
             target="_blank"
             rel="noopener noreferrer"
-            class="mobile-link px-3 py-2.5 rounded-lg hover:bg-neutral-100"
+            class="mobile-link"
             >GitHub</a
           >
         </nav>
@@ -184,77 +182,51 @@
 
     <main id="main">
       <!-- ========== HERO ========== -->
-      <section id="top" class="relative overflow-hidden">
-        <div class="absolute inset-0 gradient-bg"></div>
-        <div class="absolute inset-0 grid-pattern"></div>
-
-        <div class="relative max-w-7xl mx-auto px-6 lg:px-8 pt-20 pb-24 lg:pt-28 lg:pb-32">
-          <div class="max-w-4xl mx-auto text-center">
-            <!-- Badge -->
-            <div
-              class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/80 backdrop-blur border border-black/5 text-xs font-medium text-neutral-700 mb-8 animate-fade-in-up shadow-sm"
-            >
-              <span class="relative flex h-2 w-2">
-                <span
-                  class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"
-                ></span>
-                <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-500"></span>
-              </span>
+      <section id="top" class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="wrap">
+          <div class="hero-copy">
+            <p class="pill">
+              <span class="live" aria-hidden="true"></span>
               开源 · MIT License · 200+ 模型 · v0.38.0
-            </div>
-
-            <!-- Headline -->
-            <h1
-              class="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.05] animate-fade-in-up"
-              style="animation-delay: 0.05s"
-            >
-              一个 CLI，
-              <br class="hidden sm:block" />
-              驱动<span class="gradient-text">所有模型</span>
-            </h1>
-
-            <p
-              class="mt-7 text-lg sm:text-xl text-neutral-600 leading-relaxed max-w-2xl mx-auto animate-fade-in-up"
-              style="animation-delay: 0.15s"
-            >
-              OpenClaude 是面向云端与本地模型的开源编程智能体 CLI。<br class="hidden sm:block" />
-              支持 OpenAI、Gemini、GitHub Models、Codex、Ollama 等 200+ 模型，统一终端工作流。
             </p>
 
-            <!-- CTAs -->
-            <div
-              class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3 animate-fade-in-up"
-              style="animation-delay: 0.25s"
-            >
-              <a
-                href="#quickstart"
-                class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-neutral-900 text-white font-semibold hover:bg-neutral-800 transition shadow-lg shadow-neutral-900/20 hover:shadow-xl hover:shadow-neutral-900/30"
-              >
+            <h1 class="display mt-6">
+              一个 CLI，<br />
+              驱动<span class="grad">所有模型</span>
+            </h1>
+
+            <p class="lede mx-auto mt-6 text-center">
+              OpenClaude 是面向云端与本地模型的开源编程智能体 CLI。<br
+                class="hidden sm:block"
+              />支持 OpenAI、Gemini、GitHub Models、Codex、Ollama 等 200+ 模型，统一终端工作流。
+            </p>
+
+            <div class="hero-cta">
+              <a href="#quickstart" class="btn btn-primary">
                 快速开始
-                <svg
-                  aria-hidden="true"
-                  focusable="false"
-                  class="w-4 h-4"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2.5"
-                  viewBox="0 0 24 24"
-                >
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5-5 5M5 12h13" />
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M5 12h13m-5-6 6 6-6 6"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
                 </svg>
               </a>
               <a
                 href="https://github.com/Twigpine/openclaude"
                 target="_blank"
                 rel="noopener"
-                class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white border border-neutral-200 text-neutral-800 font-semibold hover:bg-neutral-50 hover:border-neutral-300 transition shadow-sm"
+                class="btn btn-outline"
               >
                 <svg
-                  aria-hidden="true"
-                  focusable="false"
+                  width="16"
+                  height="16"
                   viewBox="0 0 24 24"
                   fill="currentColor"
-                  class="w-4 h-4"
+                  aria-hidden="true"
                 >
                   <path
                     d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.27-1.69-1.27-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.96 10.96 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.26 5.69.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56C20.71 21.39 24 17.08 24 12c0-6.35-5.15-11.5-11.5-11.5z"
@@ -264,42 +236,53 @@
               </a>
             </div>
 
-            <!-- Quick install -->
-            <div class="mt-10 max-w-xl mx-auto animate-fade-in-up" style="animation-delay: 0.35s">
-              <div class="relative group">
-                <div
-                  class="absolute -inset-0.5 bg-gradient-to-r from-brand-500 via-purple-500 to-pink-500 rounded-xl opacity-30 blur group-hover:opacity-60 transition"
-                ></div>
-                <div class="relative flex items-center gap-3 bg-neutral-950 rounded-xl p-4 pl-5">
-                  <span class="text-pink-400 font-mono text-sm select-none">$</span>
-                  <code class="flex-1 font-mono text-sm text-neutral-100 text-left"
-                    >npm install -g @twigpine/openclaude@latest</code
-                  >
-                  <button
-                    type="button"
-                    data-copy="npm install -g @twigpine/openclaude@latest"
-                    class="copy-btn px-2.5 py-1.5 rounded-md text-xs text-neutral-400 hover:text-white"
-                    aria-label="复制代码"
-                  >
-                    <span class="copy-label">复制</span>
-                  </button>
-                </div>
+            <div class="install">
+              <div class="install-bar">
+                <span class="prompt" aria-hidden="true">$</span>
+                <code>npm install -g @twigpine/openclaude@latest</code>
+                <button
+                  type="button"
+                  data-copy="npm install -g @twigpine/openclaude@latest"
+                  class="copy-btn"
+                  aria-label="复制代码"
+                >
+                  <span class="copy-label">复制</span>
+                </button>
               </div>
             </div>
+
+            <dl class="hero-stats">
+              <div class="stat"><b>200+</b><span>可用模型</span></div>
+              <div class="stat"><b>40+</b><span>模型提供商</span></div>
+              <div class="stat"><b>60s</b><span>安装到运行</span></div>
+              <div class="stat"><b>MIT</b><span>开源许可</span></div>
+            </dl>
           </div>
 
-          <!-- Hero terminal preview -->
-          <div class="mt-20 max-w-5xl mx-auto animate-fade-in-up" style="animation-delay: 0.45s">
-            <div class="code-window rounded-2xl overflow-hidden">
-              <div class="flex items-center gap-2 px-4 py-3 border-b border-white/5">
-                <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
-                <span class="w-3 h-3 rounded-full bg-yellow-500/80"></span>
-                <span class="w-3 h-3 rounded-full bg-green-500/80"></span>
-                <span class="ml-3 text-xs font-mono text-neutral-500">openclaude — bash</span>
+          <div class="hero-art reveal">
+            <div class="code">
+              <div class="code-bar">
+                <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                <span class="code-name">openclaude — bash</span>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  aria-label="复制代码"
+                  data-copy="export OPENCLAUDE_USE_OPENAI=1
+export OPENAI_API_KEY=sk-your-key-here
+export OPENAI_MODEL=gpt-4o
+
+openclaude
+
+# 在应用内：
+#  /provider          引导式提供商配置
+#  /onboard-github    GitHub Models 入门引导
+#  /search            选择网页搜索后端（默认 Exa）"
+                >
+                  <span class="copy-label">复制</span>
+                </button>
               </div>
-              <pre
-                class="p-6 overflow-x-auto"
-              ><code><span class="tok-cmt"># 配置 OpenAI 兼容提供商</span>
+              <pre><code><span class="tok-cmt"># 配置 OpenAI 兼容提供商</span>
 <span class="tok-key">export</span> <span class="tok-var">OPENCLAUDE_USE_OPENAI</span>=<span class="tok-str">1</span>
 <span class="tok-key">export</span> <span class="tok-var">OPENAI_API_KEY</span>=<span class="tok-str">sk-your-key-here</span>
 <span class="tok-key">export</span> <span class="tok-var">OPENAI_MODEL</span>=<span class="tok-str">gpt-4o</span>
@@ -316,474 +299,343 @@
         </div>
       </section>
 
-      <!-- ========== WHY ========== -->
-      <section id="features" class="py-24 lg:py-32 bg-white">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8">
-          <div class="max-w-3xl mx-auto text-center reveal">
-            <span class="text-sm font-semibold text-brand-600 uppercase tracking-wider"
-              >为什么选择 OpenClaude</span
-            >
-            <h2 class="mt-3 text-4xl sm:text-5xl font-bold tracking-tight">
-              将编程智能体<br />集中于一处
-            </h2>
-            <p class="mt-5 text-lg text-neutral-600">
-              在云端 API 与本地模型之间无缝切换，保持统一的工作流和工具集。
-            </p>
+      <!-- ========== FEATURES ========== -->
+      <section id="features" class="sec bg-white hairline">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <p class="eyebrow">01 — 为什么选择 OpenClaude</p>
+            <h2 class="h2">将编程智能体<br />集中于一处</h2>
+            <p class="lede">在云端 API 与本地模型之间无缝切换，保持统一的工作流和工具集。</p>
           </div>
 
-          <div class="mt-16 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-            <!-- card -->
-            <div class="feature-card reveal p-7 rounded-2xl bg-white border border-neutral-200/80">
-              <div
-                class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center mb-5 shadow-lg shadow-brand-500/30"
-              >
-                <svg
-                  aria-hidden="true"
-                  focusable="false"
-                  class="w-5 h-5 text-white"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
-                  />
-                </svg>
-              </div>
-              <h3 class="text-lg font-semibold mb-2">统一 CLI</h3>
-              <p class="text-neutral-600 text-sm leading-relaxed">
-                使用一个 CLI 跨越云端 API 和本地模型后端，零切换成本。
-              </p>
-            </div>
+          <div class="bento mt-14">
+            <!-- big card -->
+            <article class="card b-lg reveal">
+              <div class="b-lg-body">
+                <div>
+                  <div class="ico" style="--c: #1e4fe6">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <rect
+                        x="3"
+                        y="4"
+                        width="18"
+                        height="16"
+                        rx="2.5"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                      />
+                      <path
+                        d="m7 9 2.5 2.5L7 14M12.5 14H17"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  <h3 class="h3 mt-5">统一 CLI</h3>
+                  <p>使用一个 CLI 跨越云端 API 和本地模型后端，零切换成本。</p>
+                </div>
 
-            <div class="feature-card reveal p-7 rounded-2xl bg-white border border-neutral-200/80">
-              <div
-                class="w-11 h-11 rounded-xl bg-gradient-to-br from-purple-500 to-purple-700 flex items-center justify-center mb-5 shadow-lg shadow-purple-500/30"
-              >
-                <svg
-                  aria-hidden="true"
-                  focusable="false"
-                  class="w-5 h-5 text-white"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
-                  />
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
-                  />
-                </svg>
+                <div class="art" aria-hidden="true">
+                  <div class="art-row">
+                    <span class="swatch" style="--c: #10a37f"></span>OpenAI
+                    <span class="model">gpt-4o</span>
+                  </div>
+                  <div class="art-row">
+                    <span class="swatch" style="--c: #4285f4"></span>Gemini
+                    <span class="model">gemini-2.5-pro</span>
+                  </div>
+                  <div class="art-row">
+                    <span class="swatch" style="--c: #0a0a0c"></span>GitHub Models
+                    <span class="model">copilot</span>
+                  </div>
+                  <div class="art-row">
+                    <span class="swatch" style="--c: #8b5cf6"></span>Ollama
+                    <span class="model">127.0.0.1:11434</span>
+                  </div>
+                </div>
               </div>
-              <h3 class="text-lg font-semibold mb-2">引导式配置</h3>
-              <p class="text-neutral-600 text-sm leading-relaxed">
-                通过
-                <code class="text-xs font-mono px-1.5 py-0.5 bg-neutral-100 rounded"
-                  >/provider</code
-                >
-                在应用内保存提供商配置。
-              </p>
-            </div>
+            </article>
 
-            <div class="feature-card reveal p-7 rounded-2xl bg-white border border-neutral-200/80">
-              <div
-                class="w-11 h-11 rounded-xl bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center mb-5 shadow-lg shadow-pink-500/30"
-              >
-                <svg
-                  aria-hidden="true"
-                  focusable="false"
-                  class="w-5 h-5 text-white"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  viewBox="0 0 24 24"
-                >
+            <article class="card b-3 reveal">
+              <div class="ico" style="--c: #7c3aed">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8" />
                   <path
+                    d="M12 3v2m0 14v2M3 12h2m14 0h2M5.6 5.6l1.4 1.4m10 10 1.4 1.4m0-12.8-1.4 1.4m-10 10L5.6 18.4"
+                    stroke="currentColor"
+                    stroke-width="1.8"
                     stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M13 10V3L4 14h7v7l9-11h-7z"
                   />
                 </svg>
               </div>
-              <h3 class="text-lg font-semibold mb-2">流式响应</h3>
-              <p class="text-neutral-600 text-sm leading-relaxed">
-                实时 token 输出和工具进度，所见即所得。
-              </p>
-            </div>
+              <h3 class="h3 mt-5">引导式配置</h3>
+              <p>通过 <code>/provider</code> 在应用内保存提供商配置。</p>
+            </article>
 
-            <div class="feature-card reveal p-7 rounded-2xl bg-white border border-neutral-200/80">
-              <div
-                class="w-11 h-11 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center mb-5 shadow-lg shadow-emerald-500/30"
-              >
-                <svg
-                  aria-hidden="true"
-                  focusable="false"
-                  class="w-5 h-5 text-white"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  viewBox="0 0 24 24"
-                >
+            <article class="card b-3 reveal">
+              <div class="ico" style="--c: #db2777">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path
-                    stroke-linecap="round"
+                    d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
                     stroke-linejoin="round"
-                    d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"
                   />
                 </svg>
               </div>
-              <h3 class="text-lg font-semibold mb-2">工具驱动</h3>
-              <p class="text-neutral-600 text-sm leading-relaxed">
-                Bash、文件读写、grep、glob、智能体、任务、MCP 与斜杠命令。
-              </p>
-            </div>
+              <h3 class="h3 mt-5">流式响应</h3>
+              <p>实时 token 输出和工具进度，所见即所得。</p>
+            </article>
 
-            <div class="feature-card reveal p-7 rounded-2xl bg-white border border-neutral-200/80">
-              <div
-                class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center mb-5 shadow-lg shadow-amber-500/30"
-              >
-                <svg
-                  aria-hidden="true"
-                  focusable="false"
-                  class="w-5 h-5 text-white"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  viewBox="0 0 24 24"
-                >
+            <article class="card b-3 reveal">
+              <div class="ico" style="--c: #0f9f6e">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path
-                    stroke-linecap="round"
+                    d="M11 4a2 2 0 1 1 4 0v1a1 1 0 0 0 1 1h3a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1a2 2 0 1 0 0 4h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1v-1a2 2 0 1 0-4 0v1a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1v-3a1 1 0 0 0-1-1H4a2 2 0 1 1 0-4h1a1 1 0 0 0 1-1V7a1 1 0 0 1 1-1h3a1 1 0 0 0 1-1V4Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
                     stroke-linejoin="round"
-                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
                   />
                 </svg>
               </div>
-              <h3 class="text-lg font-semibold mb-2">图片输入</h3>
-              <p class="text-neutral-600 text-sm leading-relaxed">
-                支持视觉模型的 URL 与 base64 图片输入。
-              </p>
-            </div>
+              <h3 class="h3 mt-5">工具驱动</h3>
+              <p>Bash、文件读写、grep、glob、智能体、任务、MCP 与斜杠命令。</p>
+            </article>
 
-            <div class="feature-card reveal p-7 rounded-2xl bg-white border border-neutral-200/80">
-              <div
-                class="w-11 h-11 rounded-xl bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center mb-5 shadow-lg shadow-cyan-500/30"
-              >
-                <svg
-                  aria-hidden="true"
-                  focusable="false"
-                  class="w-5 h-5 text-white"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  viewBox="0 0 24 24"
-                >
+            <article class="card b-3 reveal">
+              <div class="ico" style="--c: #d97706">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect
+                    x="3"
+                    y="4"
+                    width="18"
+                    height="16"
+                    rx="2.5"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                  <circle cx="8.5" cy="9.5" r="1.5" stroke="currentColor" stroke-width="1.6" />
                   <path
+                    d="m4 17 4.5-4.5L14 18m-1.5-1.5 3-3L20 17"
+                    stroke="currentColor"
+                    stroke-width="1.8"
                     stroke-linecap="round"
                     stroke-linejoin="round"
-                    d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
                   />
                 </svg>
               </div>
-              <h3 class="text-lg font-semibold mb-2">VS Code 集成</h3>
-              <p class="text-neutral-600 text-sm leading-relaxed">
-                内置 VS Code 扩展实现启动集成与主题支持。
-              </p>
-            </div>
+              <h3 class="h3 mt-5">图片输入</h3>
+              <p>支持视觉模型的 URL 与 base64 图片输入。</p>
+            </article>
 
-            <div class="feature-card reveal p-7 rounded-2xl bg-white border border-neutral-200/80">
-              <div
-                class="w-11 h-11 rounded-xl bg-gradient-to-br from-violet-500 to-indigo-600 flex items-center justify-center mb-5 shadow-lg shadow-violet-500/30"
-              >
-                <svg
-                  aria-hidden="true"
-                  focusable="false"
-                  class="w-5 h-5 text-white"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  viewBox="0 0 24 24"
-                >
+            <article class="card b-4 reveal">
+              <div class="ico" style="--c: #0284c7">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path
+                    d="M7 8v8m5-11v14m5-8v2"
+                    stroke="currentColor"
+                    stroke-width="2"
                     stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
                   />
                 </svg>
               </div>
-              <h3 class="text-lg font-semibold mb-2">Code-mode</h3>
-              <p class="text-neutral-600 text-sm leading-relaxed">
-                隔离的 QuickJS 执行运行时，经标准工具通道调用工具的编排模式（需显式开启）。
-              </p>
-            </div>
+              <h3 class="h3 mt-5">VS Code 集成</h3>
+              <p>内置 VS Code 扩展实现启动集成与主题支持。</p>
+            </article>
 
-            <div class="feature-card reveal p-7 rounded-2xl bg-white border border-neutral-200/80">
-              <div
-                class="w-11 h-11 rounded-xl bg-gradient-to-br from-sky-500 to-blue-600 flex items-center justify-center mb-5 shadow-lg shadow-sky-500/30"
-              >
-                <svg
-                  aria-hidden="true"
-                  focusable="false"
-                  class="w-5 h-5 text-white"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  viewBox="0 0 24 24"
-                >
+            <article class="card b-4 b-wide reveal">
+              <div class="ico" style="--c: #6d28d9">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path
+                    d="m8 8-4 4 4 4m8-8 4 4-4 4M14 4l-4 16"
+                    stroke="currentColor"
+                    stroke-width="1.8"
                     stroke-linecap="round"
                     stroke-linejoin="round"
-                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
                   />
                 </svg>
               </div>
-              <h3 class="text-lg font-semibold mb-2">后台会话</h3>
-              <p class="text-neutral-600 text-sm leading-relaxed">
-                <code class="text-xs font-mono px-1.5 py-0.5 bg-neutral-100 rounded">--bg</code>
-                后台运行长任务，<code class="text-xs font-mono px-1.5 py-0.5 bg-neutral-100 rounded"
-                  >ps</code
-                >、<code class="text-xs font-mono px-1.5 py-0.5 bg-neutral-100 rounded">logs</code
-                >、<code class="text-xs font-mono px-1.5 py-0.5 bg-neutral-100 rounded">wait</code
-                >、<code class="text-xs font-mono px-1.5 py-0.5 bg-neutral-100 rounded">kill</code>
+              <h3 class="h3 mt-5">Code-mode</h3>
+              <p>隔离的 QuickJS 执行运行时，经标准工具通道调用工具的编排模式（需显式开启）。</p>
+            </article>
+
+            <article class="card b-4 reveal">
+              <div class="ico" style="--c: #2563eb">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
+                  <path
+                    d="M12 7.5V12l3 2"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="h3 mt-5">后台会话</h3>
+              <p>
+                <code>--bg</code>
+                后台运行长任务，<code>ps</code>、<code>logs</code>、<code>wait</code>、<code
+                  >kill</code
+                >
                 管理会话。
               </p>
-            </div>
+            </article>
           </div>
         </div>
       </section>
 
       <!-- ========== PROVIDERS ========== -->
-      <section id="providers" class="py-24 lg:py-32 bg-neutral-50/50 relative overflow-hidden">
-        <div class="absolute inset-0 grid-pattern opacity-50"></div>
-        <div class="relative max-w-7xl mx-auto px-6 lg:px-8">
-          <div class="max-w-3xl mx-auto text-center reveal">
-            <span class="text-sm font-semibold text-brand-600 uppercase tracking-wider"
-              >支持的提供商</span
-            >
-            <h2 class="mt-3 text-4xl sm:text-5xl font-bold tracking-tight">
-              200+ 模型提供商<br />开箱即用
-            </h2>
-            <p class="mt-5 text-lg text-neutral-600">
-              从顶级云服务到本地推理，全部统一在同一接口下。
-            </p>
+      <section id="providers" class="sec relative overflow-hidden">
+        <div class="wrap">
+          <div class="sec-head center reveal">
+            <p class="eyebrow">02 — 支持的提供商</p>
+            <h2 class="h2">200+ 模型提供商<br />开箱即用</h2>
+            <p class="lede">从顶级云服务到本地推理，全部统一在同一接口下。</p>
           </div>
 
-          <div class="mt-16 reveal">
-            <div class="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-sm">
-              <table class="w-full table-fixed text-sm">
-                <thead class="bg-neutral-50 border-b border-neutral-200">
-                  <tr class="text-left">
-                    <th class="px-6 py-4 font-semibold text-neutral-700" scope="col">提供商</th>
-                    <th
-                      class="px-6 py-4 font-semibold text-neutral-700 hidden md:table-cell"
-                      scope="col"
+          <div class="ptable-wrap mt-14 reveal">
+            <table class="ptable">
+              <thead>
+                <tr>
+                  <th scope="col">提供商</th>
+                  <th scope="col" class="hidden md:table-cell" style="width: 30%">设置方式</th>
+                  <th scope="col">备注</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <span class="pv"
+                      ><span class="swatch" style="--c: #059669"></span>Twigpine OpenGateway</span
                     >
-                      设置方式
-                    </th>
-                    <th class="px-6 py-4 font-semibold text-neutral-700" scope="col">备注</th>
-                  </tr>
-                </thead>
-                <tbody class="divide-y divide-neutral-100">
-                  <tr class="provider-row">
-                    <td class="px-6 py-4 font-semibold break-words">
-                      <span class="inline-flex items-center gap-2"
-                        ><span class="w-2 h-2 rounded-full bg-emerald-500"></span>Twigpine
-                        OpenGateway</span
-                      >
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600 hidden md:table-cell">
-                      <code class="font-mono text-xs px-1.5 py-0.5 bg-neutral-100 rounded"
-                        >/provider</code
-                      >
-                      或环境变量
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600">
-                      智能网关
-                      <code class="font-mono text-xs">api.twigpine.com/v1</code>，自动智能路由
-                      MiMo、MiniMax、Qwen、GLM、Gemini
-                    </td>
-                  </tr>
-                  <tr class="provider-row">
-                    <td class="px-6 py-4 font-semibold break-words">
-                      <span class="inline-flex items-center gap-2"
-                        ><span class="w-2 h-2 rounded-full bg-blue-500"></span>AI/ML API</span
-                      >
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600 hidden md:table-cell">
-                      <code class="font-mono text-xs px-1.5 py-0.5 bg-neutral-100 rounded"
-                        >/provider</code
-                      >
-                      或 <code class="font-mono text-xs">openclaude aimlapi topup</code>
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600">
-                      一个 OpenAI 兼容端点聚合 1,000+ 模型，CLI 内引导充值与发钥
-                    </td>
-                  </tr>
-                  <tr class="provider-row">
-                    <td class="px-6 py-4 font-semibold break-words">
-                      <span class="inline-flex items-center gap-2"
-                        ><span class="w-2 h-2 rounded-full bg-amber-500"></span>Codex
-                        OAuth（ChatGPT）</span
-                      >
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600 hidden md:table-cell">
-                      <code class="font-mono text-xs px-1.5 py-0.5 bg-neutral-100 rounded"
-                        >/provider</code
-                      >
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600">
-                      浏览器登录 ChatGPT 并安全存储凭据，含 GPT-5.6 家族（Responses API）
-                    </td>
-                  </tr>
-                  <tr class="provider-row">
-                    <td class="px-6 py-4 font-semibold break-words">
-                      <span class="inline-flex items-center gap-2"
-                        ><span class="w-2 h-2 rounded-full bg-violet-500"></span>xAI
-                        OAuth（Grok）</span
-                      >
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600 hidden md:table-cell">
-                      <code class="font-mono text-xs px-1.5 py-0.5 bg-neutral-100 rounded"
-                        >/provider</code
-                      >
-                      或 <code class="font-mono text-xs">openclaude auth xai login</code>
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600">
-                      浏览器登录 xAI 账号，远程主机支持设备码流程
-                    </td>
-                  </tr>
-                  <tr class="provider-row">
-                    <td class="px-6 py-4 font-semibold break-words">
-                      <span class="inline-flex items-center gap-2"
-                        ><span class="w-2 h-2 rounded-full bg-neutral-700"></span>GitHub Models /
-                        Copilot</span
-                      >
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600 hidden md:table-cell">
-                      <code class="font-mono text-xs px-1.5 py-0.5 bg-neutral-100 rounded"
-                        >/onboard-github</code
-                      >
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600">
-                      交互式入门并保存凭据，支持 Copilot 与 Copilot Enterprise 端点
-                    </td>
-                  </tr>
-                  <tr class="provider-row">
-                    <td class="px-6 py-4 font-semibold break-words">
-                      <span class="inline-flex items-center gap-2"
-                        ><span class="w-2 h-2 rounded-full bg-emerald-500"></span>OpenAI
-                        兼容（含自定义）</span
-                      >
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600 hidden md:table-cell">
-                      <code class="font-mono text-xs px-1.5 py-0.5 bg-neutral-100 rounded"
-                        >/provider</code
-                      >
-                      或环境变量
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600">
-                      OpenRouter、DeepSeek、Groq、Mistral、LiteLLM、vLLM、llama.cpp 等兼容
-                      <code class="font-mono text-xs">/v1</code> 服务器
-                    </td>
-                  </tr>
-                  <tr class="provider-row">
-                    <td class="px-6 py-4 font-semibold break-words">
-                      <span class="inline-flex items-center gap-2"
-                        ><span class="w-2 h-2 rounded-full bg-purple-500"></span>Gemini</span
-                      >
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600 hidden md:table-cell">
-                      <code class="font-mono text-xs px-1.5 py-0.5 bg-neutral-100 rounded"
-                        >/provider</code
-                      >
-                      或环境变量
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600">
-                      Gemini OpenAI 兼容端点，支持 API key、访问令牌与 ADC 三种认证
-                    </td>
-                  </tr>
-                  <tr class="provider-row">
-                    <td class="px-6 py-4 font-semibold break-words">
-                      <span class="inline-flex items-center gap-2"
-                        ><span class="w-2 h-2 rounded-full bg-sky-500"></span>Moonshot Kimi / Z.AI
-                        GLM / 阿里云 Coding Plan</span
-                      >
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600 hidden md:table-cell">
-                      <code class="font-mono text-xs px-1.5 py-0.5 bg-neutral-100 rounded"
-                        >/provider</code
-                      >
-                      或环境变量
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600">
-                      Kimi Code（含 K3 1M/256K 上下文）、GLM Coding Plan（默认
-                      glm-5.2）、DashScope（默认 qwen3.6-plus）
-                    </td>
-                  </tr>
-                  <tr class="provider-row">
-                    <td class="px-6 py-4 font-semibold break-words">
-                      <span class="inline-flex items-center gap-2"
-                        ><span class="w-2 h-2 rounded-full bg-orange-500"></span>小米 MiMo</span
-                      >
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600 hidden md:table-cell">
-                      <code class="font-mono text-xs px-1.5 py-0.5 bg-neutral-100 rounded"
-                        >/provider</code
-                      >
-                      或环境变量
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600">
-                      OpenAI 兼容；<code class="font-mono text-xs">api.xiaomimimo.com/v1</code
-                      >；默认 <code class="font-mono text-xs">mimo-v2.5-pro</code>（Token Plan）
-                    </td>
-                  </tr>
-                  <tr class="provider-row">
-                    <td class="px-6 py-4 font-semibold break-words">
-                      <span class="inline-flex items-center gap-2"
-                        ><span class="w-2 h-2 rounded-full bg-cyan-500"></span>Ollama / LM Studio /
-                        Atomic Chat</span
-                      >
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600 hidden md:table-cell">
-                      <code class="font-mono text-xs px-1.5 py-0.5 bg-neutral-100 rounded"
-                        >/provider</code
-                      >
-                      或环境变量
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600">
-                      本地推理，无需 API key；Atomic Chat 本地
-                      <code class="font-mono text-xs">127.0.0.1:1337/v1</code> 自动检测模型
-                    </td>
-                  </tr>
-                  <tr class="provider-row">
-                    <td class="px-6 py-4 font-semibold break-words">
-                      <span class="inline-flex items-center gap-2"
-                        ><span class="w-2 h-2 rounded-full bg-indigo-500"></span>Bedrock / Vertex /
-                        Foundry / Azure OpenAI</span
-                      >
-                    </td>
-                    <td class="px-6 py-4 text-neutral-600 hidden md:table-cell">环境变量</td>
-                    <td class="px-6 py-4 text-neutral-600">
-                      Anthropic 家族云路由与企业端点（Vertex 为 Claude on Vertex AI）
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
+                  </td>
+                  <td class="hidden md:table-cell"><code>/provider</code> 或环境变量</td>
+                  <td>
+                    智能网关 <code>api.twigpine.com/v1</code>，自动智能路由
+                    MiMo、MiniMax、Qwen、GLM、Gemini
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="pv"
+                      ><span class="swatch" style="--c: #2f6bff"></span>AI/ML API</span
+                    >
+                  </td>
+                  <td class="hidden md:table-cell">
+                    <code>/provider</code> 或 <code>openclaude aimlapi topup</code>
+                  </td>
+                  <td>一个 OpenAI 兼容端点聚合 1,000+ 模型，CLI 内引导充值与发钥</td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="pv"
+                      ><span class="swatch" style="--c: #d97706"></span>Codex OAuth（ChatGPT）</span
+                    >
+                  </td>
+                  <td class="hidden md:table-cell"><code>/provider</code></td>
+                  <td>浏览器登录 ChatGPT 并安全存储凭据，含 GPT-5.6 家族（Responses API）</td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="pv"
+                      ><span class="swatch" style="--c: #7c3aed"></span>xAI OAuth（Grok）</span
+                    >
+                  </td>
+                  <td class="hidden md:table-cell">
+                    <code>/provider</code> 或 <code>openclaude auth xai login</code>
+                  </td>
+                  <td>浏览器登录 xAI 账号，远程主机支持设备码流程</td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="pv"
+                      ><span class="swatch" style="--c: #404040"></span>GitHub Models /
+                      Copilot</span
+                    >
+                  </td>
+                  <td class="hidden md:table-cell"><code>/onboard-github</code></td>
+                  <td>交互式入门并保存凭据，支持 Copilot 与 Copilot Enterprise 端点</td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="pv"
+                      ><span class="swatch" style="--c: #10a37f"></span>OpenAI
+                      兼容（含自定义）</span
+                    >
+                  </td>
+                  <td class="hidden md:table-cell"><code>/provider</code> 或环境变量</td>
+                  <td>
+                    OpenRouter、DeepSeek、Groq、Mistral、LiteLLM、vLLM、llama.cpp 等兼容
+                    <code>/v1</code> 服务器
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="pv"><span class="swatch" style="--c: #8b5cf6"></span>Gemini</span>
+                  </td>
+                  <td class="hidden md:table-cell"><code>/provider</code> 或环境变量</td>
+                  <td>Gemini OpenAI 兼容端点，支持 API key、访问令牌与 ADC 三种认证</td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="pv"
+                      ><span class="swatch" style="--c: #0ea5e9"></span>Moonshot Kimi / Z.AI GLM /
+                      阿里云 Coding Plan</span
+                    >
+                  </td>
+                  <td class="hidden md:table-cell"><code>/provider</code> 或环境变量</td>
+                  <td>
+                    Kimi Code（含 K3 1M/256K 上下文）、GLM Coding Plan（默认
+                    glm-5.2）、DashScope（默认 qwen3.6-plus）
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="pv"
+                      ><span class="swatch" style="--c: #f97316"></span>小米 MiMo</span
+                    >
+                  </td>
+                  <td class="hidden md:table-cell"><code>/provider</code> 或环境变量</td>
+                  <td>
+                    OpenAI 兼容；<code>api.xiaomimimo.com/v1</code>；默认
+                    <code>mimo-v2.5-pro</code>（Token Plan）
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="pv"
+                      ><span class="swatch" style="--c: #06b6d4"></span>Ollama / LM Studio / Atomic
+                      Chat</span
+                    >
+                  </td>
+                  <td class="hidden md:table-cell"><code>/provider</code> 或环境变量</td>
+                  <td>
+                    本地推理，无需 API key；Atomic Chat 本地
+                    <code>127.0.0.1:1337/v1</code> 自动检测模型
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <span class="pv"
+                      ><span class="swatch" style="--c: #6366f1"></span>Bedrock / Vertex / Foundry /
+                      Azure OpenAI</span
+                    >
+                  </td>
+                  <td class="hidden md:table-cell">环境变量</td>
+                  <td>Anthropic 家族云路由与企业端点（Vertex 为 Claude on Vertex AI）</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
-          <p class="mt-6 text-center text-sm text-neutral-500 reveal">
+
+          <p class="reveal mt-6 text-center text-[0.8125rem] text-neutral-500">
             完整提供商名单（40+）见官方文档：<a
               href="https://openclaude.twigpine.com/docs/providers/"
               target="_blank"
               rel="noopener"
-              class="text-brand-600 font-medium hover:underline"
+              class="font-medium text-brand-600 hover:underline"
               >openclaude.twigpine.com/docs/providers</a
             >
           </p>
@@ -791,111 +643,80 @@
       </section>
 
       <!-- ========== QUICKSTART ========== -->
-      <section id="quickstart" class="py-24 lg:py-32 bg-white">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8">
-          <div class="max-w-3xl mx-auto text-center reveal">
-            <span class="text-sm font-semibold text-brand-600 uppercase tracking-wider"
-              >快速开始</span
-            >
-            <h2 class="mt-3 text-4xl sm:text-5xl font-bold tracking-tight">三步开始使用</h2>
-            <p class="mt-5 text-lg text-neutral-600">从安装到第一次对话，只需 60 秒。</p>
+      <section id="quickstart" class="sec bg-white hairline">
+        <div class="wrap">
+          <div class="sec-head center reveal">
+            <p class="eyebrow">03 — 快速开始</p>
+            <h2 class="h2">三步开始使用</h2>
+            <p class="lede">从安装到第一次对话，只需 60 秒。</p>
           </div>
 
-          <!-- Steps -->
-          <div class="mt-16 grid lg:grid-cols-3 gap-6">
-            <div class="reveal">
-              <div class="flex items-center gap-3 mb-4">
-                <span
-                  class="w-8 h-8 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center font-bold text-sm"
-                  >1</span
-                >
-                <h3 class="font-semibold text-lg">全局安装</h3>
-              </div>
-              <div class="code-window rounded-xl overflow-hidden">
-                <div class="flex items-center justify-between px-4 py-2.5 border-b border-white/5">
-                  <span class="text-xs font-mono text-neutral-500">terminal</span>
+          <div class="steps mt-14">
+            <div class="step reveal">
+              <span class="step-n">STEP 01</span>
+              <div class="step-head"><h3>全局安装</h3></div>
+              <div class="code sm">
+                <div class="code-bar">
+                  <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                  <span class="code-name">terminal</span>
                   <button
                     type="button"
-                    data-copy="npm install -g @twigpine/openclaude@latest"
-                    class="copy-btn px-2 py-1 rounded text-xs text-neutral-400"
+                    class="copy-btn"
                     aria-label="复制代码"
+                    data-copy="npm install -g @twigpine/openclaude@latest"
                   >
                     <span class="copy-label">复制</span>
                   </button>
                 </div>
-                <pre
-                  class="p-5 text-sm overflow-x-auto"
-                ><code><span class="tok-fn">npm</span> install -g
-                  <span class="tok-str">@twigpine/openclaude@latest</span>
-                  <span class="tok-cmt"># 需要 Node &gt;=24.22.1</span></code></pre>
+                <pre><code><span class="tok-fn">npm</span> install -g <span class="tok-str">@twigpine/openclaude@latest</span></code></pre>
               </div>
-              <p class="mt-3 text-sm text-neutral-600">
+              <p class="step-note">
                 需要 Node.js &gt;=24.22.1（推荐 Node 26）。Bun 仅在源码构建和本地开发时需要。
               </p>
             </div>
 
-            <div class="reveal">
-              <div class="flex items-center gap-3 mb-4">
-                <span
-                  class="w-8 h-8 rounded-full bg-purple-100 text-purple-700 flex items-center justify-center font-bold text-sm"
-                  >2</span
-                >
-                <h3 class="font-semibold text-lg">配置提供商</h3>
-              </div>
-              <div class="code-window rounded-xl overflow-hidden">
-                <div class="flex items-center justify-between px-4 py-2.5 border-b border-white/5">
-                  <span class="text-xs font-mono text-neutral-500">macOS / Linux</span>
+            <div class="step reveal">
+              <span class="step-n">STEP 02</span>
+              <div class="step-head"><h3>配置提供商</h3></div>
+              <div class="code sm">
+                <div class="code-bar">
+                  <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                  <span class="code-name">macOS / Linux</span>
                   <button
                     type="button"
+                    class="copy-btn"
+                    aria-label="复制代码"
                     data-copy="export OPENCLAUDE_USE_OPENAI=1
 export OPENAI_API_KEY=sk-your-key-here
-export OPENAI_MODEL=gpt-4o
-
-openclaude"
-                    class="copy-btn px-2 py-1 rounded text-xs text-neutral-400"
-                    aria-label="复制代码"
+export OPENAI_MODEL=gpt-4o"
                   >
                     <span class="copy-label">复制</span>
                   </button>
                 </div>
-                <pre
-                  class="p-5 text-sm overflow-x-auto"
-                ><code><span class="tok-key">export</span> <span class="tok-var">OPENCLAUDE_USE_OPENAI</span>=<span class="tok-str">1</span>
+                <pre><code><span class="tok-key">export</span> <span class="tok-var">OPENCLAUDE_USE_OPENAI</span>=<span class="tok-str">1</span>
 <span class="tok-key">export</span> <span class="tok-var">OPENAI_API_KEY</span>=<span class="tok-str">sk-your-key</span>
 <span class="tok-key">export</span> <span class="tok-var">OPENAI_MODEL</span>=<span class="tok-str">gpt-4o</span></code></pre>
               </div>
-              <p class="mt-3 text-sm text-neutral-600">
-                或在应用内运行
-                <code class="font-mono text-xs px-1.5 py-0.5 bg-neutral-100 rounded"
-                  >/provider</code
-                >
-                进行引导式配置。
-              </p>
+              <p class="step-note">或在应用内运行 <code>/provider</code> 进行引导式配置。</p>
             </div>
 
-            <div class="reveal">
-              <div class="flex items-center gap-3 mb-4">
-                <span
-                  class="w-8 h-8 rounded-full bg-pink-100 text-pink-700 flex items-center justify-center font-bold text-sm"
-                  >3</span
-                >
-                <h3 class="font-semibold text-lg">启动智能体</h3>
-              </div>
-              <div class="code-window rounded-xl overflow-hidden">
-                <div class="flex items-center justify-between px-4 py-2.5 border-b border-white/5">
-                  <span class="text-xs font-mono text-neutral-500">terminal</span>
+            <div class="step reveal">
+              <span class="step-n">STEP 03</span>
+              <div class="step-head"><h3>启动智能体</h3></div>
+              <div class="code sm">
+                <div class="code-bar">
+                  <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                  <span class="code-name">terminal</span>
                   <button
                     type="button"
-                    data-copy="openclaude"
-                    class="copy-btn px-2 py-1 rounded text-xs text-neutral-400"
+                    class="copy-btn"
                     aria-label="复制代码"
+                    data-copy="openclaude"
                   >
                     <span class="copy-label">复制</span>
                   </button>
                 </div>
-                <pre
-                  class="p-5 text-sm overflow-x-auto"
-                ><code><span class="tok-fn">openclaude</span>
+                <pre><code><span class="tok-fn">openclaude</span>
 
 <span class="tok-cmt"># 应用内可用：</span>
 <span class="tok-cmt"># /provider</span>
@@ -903,65 +724,50 @@ openclaude"
 <span class="tok-cmt"># /search</span>
 <span class="tok-cmt"># openclaude --resume / --continue / --bg</span></code></pre>
               </div>
-              <p class="mt-3 text-sm text-neutral-600">
-                享受流式输出、工具调用与多步骤智能体工作流。
-              </p>
+              <p class="step-note">享受流式输出、工具调用与多步骤智能体工作流。</p>
             </div>
           </div>
 
-          <!-- Local Ollama setup -->
-          <div class="mt-16 reveal">
-            <div
-              class="rounded-2xl bg-gradient-to-br from-neutral-900 to-neutral-800 p-8 lg:p-10 text-white relative overflow-hidden"
-            >
-              <div
-                class="absolute top-0 right-0 w-64 h-64 bg-cyan-500/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4"
-              ></div>
-              <div class="relative">
-                <div class="flex items-center gap-2 mb-3">
-                  <span
-                    class="px-2.5 py-1 rounded-full bg-cyan-500/20 text-cyan-300 text-xs font-semibold"
-                    >本地推理</span
-                  >
-                  <span
-                    class="px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-semibold"
-                    >无需 API Key</span
-                  >
-                </div>
-                <h3 class="text-2xl lg:text-3xl font-bold mb-2">最快的本地 Ollama 设置</h3>
-                <p class="text-neutral-300 mb-6 max-w-2xl">
-                  在本地机器上运行开源模型，完全私有、零成本。
-                </p>
+          <div class="panel-dark reveal mt-14">
+            <div class="relative">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="tag cyan">本地推理</span>
+                <span class="tag green">无需 API Key</span>
+              </div>
+              <h3
+                class="mt-4 text-[clamp(1.4rem,2.6vw,1.9rem)] font-bold tracking-[-0.03em]"
+                style="font-family: var(--font-display)"
+              >
+                最快的本地 Ollama 设置
+              </h3>
+              <p class="mt-2 max-w-2xl text-sm leading-relaxed text-neutral-400">
+                在本地机器上运行开源模型，完全私有、零成本。
+              </p>
 
-                <div class="grid md:grid-cols-2 gap-4">
-                  <div class="rounded-xl bg-black/40 border border-white/5 overflow-hidden">
-                    <div
-                      class="px-4 py-2.5 border-b border-white/5 text-xs font-mono text-neutral-400"
-                    >
-                      macOS / Linux
-                    </div>
-                    <pre
-                      class="p-4 text-sm overflow-x-auto"
-                    ><code><span class="tok-key">export</span> <span class="tok-var">OPENCLAUDE_USE_OPENAI</span>=<span class="tok-str">1</span>
+              <div class="grid-2 mt-7">
+                <div class="code">
+                  <div class="code-bar">
+                    <span class="dot r"></span><span class="dot y"></span
+                    ><span class="dot g"></span>
+                    <span class="code-name">macOS / Linux</span>
+                  </div>
+                  <pre><code><span class="tok-key">export</span> <span class="tok-var">OPENCLAUDE_USE_OPENAI</span>=<span class="tok-str">1</span>
 <span class="tok-key">export</span> <span class="tok-var">OPENAI_BASE_URL</span>=<span class="tok-str">http://localhost:11434/v1</span>
 <span class="tok-key">export</span> <span class="tok-var">OPENAI_MODEL</span>=<span class="tok-str">qwen2.5-coder:7b</span>
 
 <span class="tok-fn">openclaude</span></code></pre>
+                </div>
+                <div class="code">
+                  <div class="code-bar">
+                    <span class="dot r"></span><span class="dot y"></span
+                    ><span class="dot g"></span>
+                    <span class="code-name">Windows PowerShell</span>
                   </div>
-                  <div class="rounded-xl bg-black/40 border border-white/5 overflow-hidden">
-                    <div
-                      class="px-4 py-2.5 border-b border-white/5 text-xs font-mono text-neutral-400"
-                    >
-                      Windows PowerShell
-                    </div>
-                    <pre
-                      class="p-4 text-sm overflow-x-auto"
-                    ><code><span class="tok-var">$env:OPENCLAUDE_USE_OPENAI</span>=<span class="tok-str">"1"</span>
+                  <pre><code><span class="tok-var">$env:OPENCLAUDE_USE_OPENAI</span>=<span class="tok-str">"1"</span>
 <span class="tok-var">$env:OPENAI_BASE_URL</span>=<span class="tok-str">"http://localhost:11434/v1"</span>
 <span class="tok-var">$env:OPENAI_MODEL</span>=<span class="tok-str">"qwen2.5-coder:7b"</span>
 
 <span class="tok-fn">openclaude</span></code></pre>
-                  </div>
                 </div>
               </div>
             </div>
@@ -970,103 +776,78 @@ openclaude"
       </section>
 
       <!-- ========== AGENT ROUTING ========== -->
-      <section class="py-24 lg:py-32 bg-neutral-50/50 relative overflow-hidden">
-        <div class="absolute inset-0 grid-pattern opacity-40"></div>
-        <div class="relative max-w-7xl mx-auto px-6 lg:px-8">
-          <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <section class="sec relative overflow-hidden">
+        <div class="wrap">
+          <div class="split">
             <div class="reveal">
-              <span class="text-sm font-semibold text-brand-600 uppercase tracking-wider"
-                >智能体路由</span
-              >
-              <h2 class="mt-3 text-4xl sm:text-5xl font-bold tracking-tight">
-                为每个智能体<br />分配最佳模型
-              </h2>
-              <p class="mt-6 text-lg text-neutral-600 leading-relaxed">
+              <p class="eyebrow">04 — 智能体路由</p>
+              <h2 class="h2 mt-4">为每个智能体<br />分配最佳模型</h2>
+              <p class="lede mt-5">
                 通过基于设置的路由将不同的智能体分配到不同的模型。这对成本优化或按模型特长分配工作非常有用。
               </p>
 
-              <ul class="mt-8 space-y-4">
-                <li class="flex gap-3">
-                  <span
-                    class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-100 flex items-center justify-center mt-0.5"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      focusable="false"
-                      class="w-3.5 h-3.5 text-brand-700"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="3"
-                      viewBox="0 0 24 24"
-                    >
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              <div class="checks">
+                <div class="check">
+                  <span class="check-mark" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none">
+                      <path
+                        d="m5 13 4 4L19 7"
+                        stroke="currentColor"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
                     </svg>
                   </span>
                   <div>
-                    <strong class="text-neutral-900">成本优化</strong>
-                    <p class="text-sm text-neutral-600 mt-0.5">
-                      将廉价模型用于探索，将昂贵模型用于关键路径
-                    </p>
+                    <strong>成本优化</strong>
+                    <p>将廉价模型用于探索，将昂贵模型用于关键路径</p>
                   </div>
-                </li>
-                <li class="flex gap-3">
-                  <span
-                    class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-100 flex items-center justify-center mt-0.5"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      focusable="false"
-                      class="w-3.5 h-3.5 text-brand-700"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="3"
-                      viewBox="0 0 24 24"
-                    >
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </div>
+                <div class="check">
+                  <span class="check-mark" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none">
+                      <path
+                        d="m5 13 4 4L19 7"
+                        stroke="currentColor"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
                     </svg>
                   </span>
                   <div>
-                    <strong class="text-neutral-900">按特长分配</strong>
-                    <p class="text-sm text-neutral-600 mt-0.5">
-                      前端任务用一个模型，规划任务用另一个模型
-                    </p>
+                    <strong>按特长分配</strong>
+                    <p>前端任务用一个模型，规划任务用另一个模型</p>
                   </div>
-                </li>
-                <li class="flex gap-3">
-                  <span
-                    class="flex-shrink-0 w-6 h-6 rounded-full bg-brand-100 flex items-center justify-center mt-0.5"
-                  >
-                    <svg
-                      aria-hidden="true"
-                      focusable="false"
-                      class="w-3.5 h-3.5 text-brand-700"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="3"
-                      viewBox="0 0 24 24"
-                    >
-                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </div>
+                <div class="check">
+                  <span class="check-mark" aria-hidden="true">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none">
+                      <path
+                        d="m5 13 4 4L19 7"
+                        stroke="currentColor"
+                        stroke-width="3"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
                     </svg>
                   </span>
                   <div>
-                    <strong class="text-neutral-900">优雅回退</strong>
-                    <p class="text-sm text-neutral-600 mt-0.5">未匹配路由时，全局提供商作为回退</p>
+                    <strong>优雅回退</strong>
+                    <p>未匹配路由时，全局提供商作为回退</p>
                   </div>
-                </li>
-              </ul>
+                </div>
+              </div>
             </div>
 
             <div class="reveal">
-              <div class="code-window rounded-2xl overflow-hidden">
-                <div class="flex items-center justify-between px-4 py-3 border-b border-white/5">
-                  <div class="flex items-center gap-2">
-                    <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
-                    <span class="w-3 h-3 rounded-full bg-yellow-500/80"></span>
-                    <span class="w-3 h-3 rounded-full bg-green-500/80"></span>
-                    <span class="ml-2 text-xs font-mono text-neutral-500">~/.openclaude.json</span>
-                  </div>
+              <div class="code">
+                <div class="code-bar">
+                  <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                  <span class="code-name">~/.openclaude.json</span>
                 </div>
-                <pre class="p-6 text-sm overflow-x-auto"><code><span class="tok-cmt">{</span>
+                <pre><code><span class="tok-cmt">{</span>
   <span class="tok-str">"agentModels"</span>: {
     <span class="tok-str">"deepseek-v4-flash"</span>: {
       <span class="tok-str">"base_url"</span>: <span class="tok-str">"https://api.deepseek.com/v1"</span>,
@@ -1086,26 +867,20 @@ openclaude"
   }
 <span class="tok-cmt">}</span></code></pre>
               </div>
-              <div class="mt-4 flex gap-2.5 p-4 rounded-xl bg-amber-50 border border-amber-200">
-                <svg
-                  aria-hidden="true"
-                  focusable="false"
-                  class="flex-shrink-0 w-5 h-5 text-amber-600"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  viewBox="0 0 24 24"
-                >
+
+              <div class="notice">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path
+                    d="M12 9v4m0 4h.01M10.3 3.9 2.5 17.4A1.8 1.8 0 0 0 4 20h16a1.8 1.8 0 0 0 1.5-2.6L13.7 3.9a1.9 1.9 0 0 0-3.4 0Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
                     stroke-linecap="round"
                     stroke-linejoin="round"
-                    d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"
                   />
                 </svg>
-                <p class="text-sm text-amber-900">
-                  <strong>注意：</strong><code class="font-mono text-xs">api_key</code> 以明文存储于
-                  <code class="font-mono text-xs">settings.json</code
-                  >。请保持文件私有，不要提交到版本控制。
+                <p>
+                  <strong>注意：</strong><code>api_key</code> 以明文存储于
+                  <code>settings.json</code>。请保持文件私有，不要提交到版本控制。
                 </p>
               </div>
             </div>
@@ -1114,323 +889,294 @@ openclaude"
       </section>
 
       <!-- ========== gRPC ========== -->
-      <section id="grpc" class="py-24 lg:py-32 bg-white">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8">
-          <div class="max-w-3xl mx-auto text-center reveal">
-            <span class="text-sm font-semibold text-brand-600 uppercase tracking-wider"
-              >无头模式</span
-            >
-            <h2 class="mt-3 text-4xl sm:text-5xl font-bold tracking-tight">gRPC 服务器</h2>
-            <p class="mt-5 text-lg text-neutral-600">
+      <section id="grpc" class="sec bg-white hairline">
+        <div class="wrap">
+          <div class="sec-head center reveal">
+            <p class="eyebrow">05 — 无头模式</p>
+            <h2 class="h2">gRPC 服务器</h2>
+            <p class="lede">
               将智能体能力（工具、bash、文件编辑）集成到任何应用、CI/CD 流水线或自定义 UI 中。
             </p>
           </div>
 
-          <div class="mt-16 grid md:grid-cols-2 gap-6 reveal">
-            <div
-              class="p-7 rounded-2xl bg-gradient-to-br from-neutral-50 to-white border border-neutral-200"
-            >
-              <div class="flex items-center gap-3 mb-4">
-                <span
-                  class="w-9 h-9 rounded-lg bg-brand-100 text-brand-700 flex items-center justify-center font-bold"
-                  >1</span
-                >
-                <h3 class="font-semibold text-lg">启动 gRPC 服务器</h3>
+          <div class="grid-2 mt-14">
+            <article class="card reveal">
+              <div class="flex items-center justify-between gap-3">
+                <h3 class="h3">启动 gRPC 服务器</h3>
+                <span class="font-mono text-[0.6875rem] text-neutral-400">01</span>
               </div>
-              <p class="text-sm text-neutral-600 mb-4">
-                在
-                <code class="font-mono text-xs px-1.5 py-0.5 bg-neutral-100 rounded"
-                  >localhost:50051</code
-                >
-                启动核心引擎作为 gRPC 服务。
-              </p>
-              <div class="code-window rounded-xl overflow-hidden">
-                <pre
-                  class="p-4 text-sm overflow-x-auto"
-                ><code><span class="tok-fn">npm</span> run dev:grpc</code></pre>
-              </div>
-              <div class="mt-4 space-y-2 text-sm">
-                <div class="flex justify-between gap-3 py-1.5 border-b border-neutral-100">
-                  <code class="font-mono text-xs text-neutral-700">GRPC_PORT</code>
-                  <span class="text-neutral-500">默认 <code class="font-mono">50051</code></span>
-                </div>
-                <div class="flex justify-between gap-3 py-1.5">
-                  <code class="font-mono text-xs text-neutral-700">GRPC_HOST</code>
-                  <span class="text-neutral-500"
-                    >默认 <code class="font-mono">localhost</code></span
+              <p>在 <code>localhost:50051</code> 启动核心引擎作为 gRPC 服务。</p>
+              <div class="code sm mt-5">
+                <div class="code-bar">
+                  <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                  <span class="code-name">terminal</span>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    aria-label="复制代码"
+                    data-copy="npm run dev:grpc"
                   >
+                    <span class="copy-label">复制</span>
+                  </button>
                 </div>
+                <pre><code><span class="tok-fn">npm</span> run dev:grpc</code></pre>
               </div>
-            </div>
+              <div class="env-list">
+                <div class="env-row"><code>GRPC_PORT</code><span>默认 50051</span></div>
+                <div class="env-row"><code>GRPC_HOST</code><span>默认 localhost</span></div>
+              </div>
+            </article>
 
-            <div
-              class="p-7 rounded-2xl bg-gradient-to-br from-neutral-50 to-white border border-neutral-200"
-            >
-              <div class="flex items-center gap-3 mb-4">
-                <span
-                  class="w-9 h-9 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center font-bold"
-                  >2</span
-                >
-                <h3 class="font-semibold text-lg">运行测试 CLI</h3>
+            <article class="card reveal">
+              <div class="flex items-center justify-between gap-3">
+                <h3 class="h3">运行测试 CLI</h3>
+                <span class="font-mono text-[0.6875rem] text-neutral-400">02</span>
               </div>
-              <p class="text-sm text-neutral-600 mb-4">
-                完全通过 gRPC 通信的轻量级 CLI 客户端，支持颜色渲染与权限确认。
-              </p>
-              <div class="code-window rounded-xl overflow-hidden">
-                <pre
-                  class="p-4 text-sm overflow-x-auto"
-                ><code><span class="tok-fn">npm</span> run dev:grpc:cli</code></pre>
+              <p>完全通过 gRPC 通信的轻量级 CLI 客户端，支持颜色渲染与权限确认。</p>
+              <div class="code sm mt-5">
+                <div class="code-bar">
+                  <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+                  <span class="code-name">terminal</span>
+                  <button
+                    type="button"
+                    class="copy-btn"
+                    aria-label="复制代码"
+                    data-copy="npm run dev:grpc:cli"
+                  >
+                    <span class="copy-label">复制</span>
+                  </button>
+                </div>
+                <pre><code><span class="tok-fn">npm</span> run dev:grpc:cli</code></pre>
               </div>
-              <p class="mt-4 text-xs text-neutral-500">
-                gRPC 定义位于
-                <code class="font-mono text-xs px-1 py-0.5 bg-neutral-100 rounded"
-                  >src/proto/openclaude.proto</code
-                >，可生成 Python、Go、Rust 等客户端。
+              <p class="meta-note">
+                gRPC 定义位于 <code>src/proto/openclaude.proto</code>，可生成 Python、Go、Rust
+                等客户端。
               </p>
-            </div>
+            </article>
           </div>
         </div>
       </section>
 
       <!-- ========== WEB SEARCH ========== -->
-      <section class="py-24 lg:py-32 bg-neutral-50/50">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8">
-          <div class="grid lg:grid-cols-3 gap-8 items-start">
-            <div class="lg:col-span-1 reveal">
-              <span class="text-sm font-semibold text-brand-600 uppercase tracking-wider"
-                >网页能力</span
-              >
-              <h2 class="mt-3 text-3xl lg:text-4xl font-bold tracking-tight">
-                网页搜索<br />与抓取
-              </h2>
-              <p class="mt-5 text-neutral-600 leading-relaxed">
-                非 Anthropic 模型默认使用 Exa 免密钥免费层，让 GPT-4o、DeepSeek、Gemini、Ollama
-                开箱即用。用
-                <code class="font-mono text-xs px-1.5 py-0.5 bg-neutral-100 rounded">/search</code>
-                可切换后端、添加 API key 或测试搜索。
+      <section class="sec hairline">
+        <div class="wrap">
+          <div class="sec-head center reveal">
+            <p class="eyebrow">06 — 网页能力</p>
+            <h2 class="h2">网页搜索与抓取</h2>
+            <p class="lede">
+              非 Anthropic 模型默认使用 Exa 免密钥免费层，让 GPT-4o、DeepSeek、Gemini、Ollama
+              开箱即用。用 <code class="inline-code">/search</code> 可切换后端、添加 API key
+              或测试搜索。
+            </p>
+          </div>
+
+          <div class="grid-2 mt-14">
+            <article class="card">
+              <div class="flex items-center gap-2">
+                <span
+                  class="rounded-md border border-emerald-200 bg-emerald-50 px-1.5 py-0.5 font-mono text-[0.625rem] font-medium tracking-wide text-emerald-700"
+                  >免费</span
+                >
+                <h4 class="text-sm font-semibold">Exa 默认</h4>
+              </div>
+              <p>
+                Exa 免密钥免费层为非 Claude 模型的默认搜索，有每秒与每日限额；DuckDuckGo
+                为最后兜底。
               </p>
-            </div>
-
-            <div class="lg:col-span-2 grid sm:grid-cols-2 gap-5 reveal">
-              <div class="p-6 rounded-2xl bg-white border border-neutral-200">
-                <div class="flex items-center gap-2 mb-3">
-                  <span
-                    class="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-700 text-xs font-semibold"
-                    >免费</span
-                  >
-                  <h4 class="font-semibold">Exa 默认</h4>
-                </div>
-                <p class="text-sm text-neutral-600 mb-3">
-                  Exa 免密钥免费层为非 Claude 模型的默认搜索，有每秒与每日限额；DuckDuckGo
-                  为最后兜底。
-                </p>
-                <div class="code-window rounded-lg overflow-hidden">
-                  <pre
-                    class="p-3 text-xs overflow-x-auto"
-                  ><code><span class="tok-fn">/search</span> <span class="tok-cmt"># 选择后端</span>
+              <div class="code sm mt-4">
+                <pre><code><span class="tok-fn">/search</span> <span class="tok-cmt"># 选择后端</span>
 <span class="tok-fn">/search</span> key exa  <span class="tok-cmt"># 添加 Exa API key</span></code></pre>
-                </div>
               </div>
+            </article>
 
-              <div class="p-6 rounded-2xl bg-white border border-neutral-200">
-                <div class="flex items-center gap-2 mb-3">
-                  <span
-                    class="px-2 py-0.5 rounded-md bg-orange-100 text-orange-700 text-xs font-semibold"
-                    >推荐</span
-                  >
-                  <h4 class="font-semibold">Firecrawl 增强</h4>
-                </div>
-                <p class="text-sm text-neutral-600 mb-3">
-                  可选增强：配置后 WebSearch 走 Firecrawl API，WebFetch 走抓取端点，正确处理 JS
-                  渲染页面；免费版含 500 积分。
-                </p>
-                <div class="code-window rounded-lg overflow-hidden">
-                  <pre
-                    class="p-3 text-xs overflow-x-auto"
-                  ><code><span class="tok-key">export</span> <span class="tok-var">FIRECRAWL_API_KEY</span>=<span class="tok-str">your-key</span></code></pre>
-                </div>
+            <article class="card">
+              <div class="flex items-center gap-2">
+                <span
+                  class="rounded-md border border-amber-200 bg-amber-50 px-1.5 py-0.5 font-mono text-[0.625rem] font-medium tracking-wide text-amber-700"
+                  >推荐</span
+                >
+                <h4 class="text-sm font-semibold">Firecrawl 增强</h4>
               </div>
-            </div>
+              <p>
+                可选增强：配置后 WebSearch 走 Firecrawl API，WebFetch 走抓取端点，正确处理 JS
+                渲染页面；免费版含 500 积分。
+              </p>
+              <div class="code sm mt-4">
+                <pre><code><span class="tok-key">export</span> <span class="tok-var">FIRECRAWL_API_KEY</span>=<span class="tok-str">your-key</span></code></pre>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
       <!-- ========== SPONSORS ========== -->
-      <section class="py-24 bg-white border-t border-neutral-100">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8">
-          <div class="text-center reveal">
-            <span class="text-sm font-semibold text-brand-600 uppercase tracking-wider"
-              >赞助商</span
-            >
-            <h2 class="mt-3 text-3xl sm:text-4xl font-bold tracking-tight">感谢支持的伙伴</h2>
+      <section class="sec bg-white hairline">
+        <div class="wrap">
+          <div class="sec-head center reveal">
+            <p class="eyebrow">07 — 赞助商</p>
+            <h2 class="h2">感谢支持的伙伴</h2>
           </div>
 
-          <div class="mt-12 flex flex-wrap items-center justify-center gap-8 sm:gap-16 reveal">
-            <a
-              href="https://twigpine.com"
-              target="_blank"
-              rel="noopener"
-              class="group flex flex-col items-center gap-3 transition hover:scale-105"
-            >
-              <div
-                class="w-20 h-20 rounded-2xl bg-gradient-to-br from-brand-50 to-brand-100 border border-brand-200 flex items-center justify-center text-2xl font-bold text-brand-700 shadow-sm group-hover:shadow-md transition"
-              >
-                T
-              </div>
-              <span class="font-semibold text-neutral-700 group-hover:text-neutral-900"
-                >Twigpine</span
-              >
+          <div class="sponsors reveal mt-12">
+            <a href="https://twigpine.com" target="_blank" rel="noopener" class="sponsor">
+              <span class="sponsor-mark">T</span>
+              <span>
+                <span class="sponsor-name block">Twigpine</span>
+                <span class="sponsor-sub">twigpine.com</span>
+              </span>
             </a>
-            <a
-              href="https://gitlawb.com"
-              target="_blank"
-              rel="noopener"
-              class="group flex flex-col items-center gap-3 transition hover:scale-105"
-            >
-              <div
-                class="w-20 h-20 rounded-2xl bg-gradient-to-br from-brand-50 to-brand-100 border border-brand-200 flex items-center justify-center text-2xl font-bold text-brand-700 shadow-sm group-hover:shadow-md transition"
-              >
-                G
-              </div>
-              <span class="font-semibold text-neutral-700 group-hover:text-neutral-900"
-                >GitLawb（镜像）</span
-              >
+            <a href="https://gitlawb.com" target="_blank" rel="noopener" class="sponsor">
+              <span class="sponsor-mark">G</span>
+              <span>
+                <span class="sponsor-name block">GitLawb（镜像）</span>
+                <span class="sponsor-sub">gitlawb.com</span>
+              </span>
             </a>
-            <a
-              href="https://bankr.bot"
-              target="_blank"
-              rel="noopener"
-              class="group flex flex-col items-center gap-3 transition hover:scale-105"
-            >
-              <div
-                class="w-20 h-20 rounded-2xl bg-gradient-to-br from-purple-50 to-purple-100 border border-purple-200 flex items-center justify-center text-2xl font-bold text-purple-700 shadow-sm group-hover:shadow-md transition"
-              >
-                B
-              </div>
-              <span class="font-semibold text-neutral-700 group-hover:text-neutral-900"
-                >Bankr.bot</span
-              >
+            <a href="https://bankr.bot" target="_blank" rel="noopener" class="sponsor">
+              <span class="sponsor-mark">B</span>
+              <span>
+                <span class="sponsor-name block">Bankr.bot</span>
+                <span class="sponsor-sub">bankr.bot</span>
+              </span>
             </a>
-            <a
-              href="https://atomic.chat/"
-              target="_blank"
-              rel="noopener"
-              class="group flex flex-col items-center gap-3 transition hover:scale-105"
-            >
-              <div
-                class="w-20 h-20 rounded-2xl bg-gradient-to-br from-pink-50 to-pink-100 border border-pink-200 flex items-center justify-center text-2xl font-bold text-pink-700 shadow-sm group-hover:shadow-md transition"
-              >
-                A
-              </div>
-              <span class="font-semibold text-neutral-700 group-hover:text-neutral-900"
-                >Atomic Chat</span
-              >
+            <a href="https://atomic.chat/" target="_blank" rel="noopener" class="sponsor">
+              <span class="sponsor-mark">A</span>
+              <span>
+                <span class="sponsor-name block">Atomic Chat</span>
+                <span class="sponsor-sub">atomic.chat</span>
+              </span>
             </a>
           </div>
         </div>
       </section>
 
       <!-- ========== COMMUNITY / CTA ========== -->
-      <section
-        id="community"
-        class="py-24 lg:py-32 bg-gradient-to-br from-neutral-950 via-neutral-900 to-neutral-950 text-white relative overflow-hidden"
-      >
-        <div
-          class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-gradient-to-br from-brand-500/20 via-purple-500/10 to-transparent rounded-full blur-3xl"
-        ></div>
-        <div class="relative max-w-5xl mx-auto px-6 lg:px-8 text-center">
-          <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight reveal">
-            准备好<span class="gradient-text">解放生产力</span>了吗？
-          </h2>
-          <p class="mt-6 text-lg text-neutral-400 max-w-2xl mx-auto reveal">
-            加入 OpenClaude 社区，与开发者一起塑造下一代多提供商编程智能体。
-          </p>
+      <section id="community" class="cta sec">
+        <div class="wrap">
+          <div class="mx-auto max-w-3xl text-center">
+            <p class="eyebrow reveal justify-center text-brand-300">08 — 社区</p>
+            <h2 class="display reveal mt-5 !text-[clamp(2.2rem,5vw,3.75rem)]">
+              准备好<span class="gradient-text">解放生产力</span>了吗？
+            </h2>
+            <p class="reveal mx-auto mt-5 max-w-xl text-base leading-relaxed text-neutral-400">
+              加入 OpenClaude 社区，与开发者一起塑造下一代多提供商编程智能体。
+            </p>
 
-          <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3 reveal">
-            <a
-              href="https://github.com/Twigpine/openclaude"
-              target="_blank"
-              rel="noopener"
-              class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white text-neutral-900 font-semibold hover:bg-neutral-100 transition shadow-lg"
-            >
-              <svg
-                aria-hidden="true"
-                focusable="false"
-                viewBox="0 0 24 24"
-                fill="currentColor"
-                class="w-4 h-4"
+            <div class="reveal mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
+              <a
+                href="https://github.com/Twigpine/openclaude"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-light"
               >
-                <path
-                  d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.27-1.69-1.27-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.96 10.96 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.26 5.69.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56C20.71 21.39 24 17.08 24 12c0-6.35-5.15-11.5-11.5-11.5z"
-                />
-              </svg>
-              Star on GitHub
-            </a>
-            <a
-              href="https://github.com/Twigpine/openclaude/discussions"
-              target="_blank"
-              rel="noopener"
-              class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 border border-white/20 text-white font-semibold hover:bg-white/15 transition backdrop-blur"
-            >
-              <svg
-                aria-hidden="true"
-                focusable="false"
-                class="w-4 h-4"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                viewBox="0 0 24 24"
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.27-1.69-1.27-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.18a10.96 10.96 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.26 5.69.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.68.8.56C20.71 21.39 24 17.08 24 12c0-6.35-5.15-11.5-11.5-11.5z"
+                  />
+                </svg>
+                Star on GitHub
+              </a>
+              <a
+                href="https://github.com/Twigpine/openclaude/discussions"
+                target="_blank"
+                rel="noopener"
+                class="btn btn-glass"
               >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.86 9.86 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"
-                />
-              </svg>
-              加入讨论
-            </a>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M20 11.5c0 4.1-3.6 7.4-8 7.4-1 0-2-.2-2.9-.5L4 20l1.4-3.3A7 7 0 0 1 4 11.5C4 7.4 7.6 4 12 4s8 3.4 8 7.5Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                加入讨论
+              </a>
+            </div>
           </div>
 
-          <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 reveal">
+          <div class="quick-grid reveal mt-14">
             <a
               href="https://github.com/Twigpine/openclaude/discussions"
               target="_blank"
               rel="noopener"
-              class="p-5 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition text-left group"
+              class="quick-link"
             >
-              <div class="text-2xl mb-2">💬</div>
-              <h4 class="font-semibold text-white">Discussions</h4>
-              <p class="text-xs text-neutral-400 mt-1">问答与社区交流</p>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M20 11.5c0 4.1-3.6 7.4-8 7.4-1 0-2-.2-2.9-.5L4 20l1.4-3.3A7 7 0 0 1 4 11.5C4 7.4 7.6 4 12 4s8 3.4 8 7.5Z"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <h4>Discussions</h4>
+              <p>问答与社区交流</p>
             </a>
             <a
               href="https://github.com/Twigpine/openclaude/issues"
               target="_blank"
               rel="noopener"
-              class="p-5 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition text-left group"
+              class="quick-link"
             >
-              <div class="text-2xl mb-2">🐛</div>
-              <h4 class="font-semibold text-white">Issues</h4>
-              <p class="text-xs text-neutral-400 mt-1">报告 bug 与功能需求</p>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7" />
+                <path
+                  d="M12 8v4.5m0 3h.01"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <h4>Issues</h4>
+              <p>报告 bug 与功能需求</p>
             </a>
             <a
               href="https://github.com/Twigpine/openclaude/blob/main/SECURITY.md"
               target="_blank"
               rel="noopener"
-              class="p-5 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition text-left group"
+              class="quick-link"
             >
-              <div class="text-2xl mb-2">🔒</div>
-              <h4 class="font-semibold text-white">Security</h4>
-              <p class="text-xs text-neutral-400 mt-1">安全策略与披露</p>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M12 3.2 19 6v5.4c0 4.3-2.9 7.9-7 9.4-4.1-1.5-7-5.1-7-9.4V6l7-2.8Z"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="m9 12 2 2 4-4"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <h4>Security</h4>
+              <p>安全策略与披露</p>
             </a>
             <a
               href="https://github.com/Twigpine/openclaude/blob/main/vscode-extension/openclaude-vscode"
               target="_blank"
               rel="noopener"
-              class="p-5 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 transition text-left group"
+              class="quick-link"
             >
-              <div class="text-2xl mb-2">🧩</div>
-              <h4 class="font-semibold text-white">VS Code 扩展</h4>
-              <p class="text-xs text-neutral-400 mt-1">编辑器集成</p>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M4 5.5 8 4l8 7.5L8 19l-4-1.5V5.5Zm12 4L20 7.5v9L16 14"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <h4>VS Code 扩展</h4>
+              <p>编辑器集成</p>
             </a>
           </div>
         </div>
@@ -1438,29 +1184,55 @@ openclaude"
     </main>
 
     <!-- ========== FOOTER ========== -->
-    <footer class="bg-neutral-950 text-neutral-400 border-t border-white/5">
-      <div class="max-w-7xl mx-auto px-6 lg:px-8 py-12">
-        <div class="grid md:grid-cols-4 gap-8 mb-10">
-          <div class="md:col-span-1">
-            <div class="flex items-center gap-2.5 mb-4">
-              <div
-                class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 via-purple-500 to-pink-500 flex items-center justify-center"
-              >
-                <span class="text-white font-bold">⌘</span>
-              </div>
-              <span class="font-bold text-lg text-white">OpenClaude</span>
+    <footer class="footer">
+      <div class="wrap py-14">
+        <div class="footer-grid">
+          <div class="col-span-2 md:col-span-1">
+            <div class="flex items-center gap-2.5">
+              <span class="brand-mark" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M8 8.5 11.5 12 8 15.5"
+                    stroke="white"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="16" cy="15.5" r="1.4" fill="white" />
+                </svg>
+              </span>
+              <span class="brand-name text-white">OpenClaude</span>
             </div>
-            <p class="text-sm leading-relaxed">面向云端和本地模型的开源编程智能体 CLI。</p>
+            <p class="mt-4 max-w-xs text-sm leading-relaxed">
+              面向云端和本地模型的开源编程智能体 CLI。
+            </p>
+            <a
+              href="https://www.npmjs.com/package/@twigpine/openclaude"
+              target="_blank"
+              rel="noopener"
+              class="mt-5 inline-flex items-center gap-1.5 font-mono text-[0.6875rem] text-neutral-500 hover:text-white"
+            >
+              @twigpine/openclaude
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M7 17 17 7m0 0H8m9 0v9"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
           </div>
+
           <div>
-            <h4 class="font-semibold text-white mb-3 text-sm">文档</h4>
-            <ul class="space-y-2 text-sm">
+            <h4>文档</h4>
+            <ul class="space-y-2.5 text-sm">
               <li>
                 <a
                   href="https://github.com/Twigpine/openclaude/blob/main/docs/non-technical-setup.md"
                   target="_blank"
                   rel="noopener"
-                  class="hover:text-white transition"
                   >非技术用户安装</a
                 >
               </li>
@@ -1469,7 +1241,6 @@ openclaude"
                   href="https://github.com/Twigpine/openclaude/blob/main/docs/quick-start-windows.md"
                   target="_blank"
                   rel="noopener"
-                  class="hover:text-white transition"
                   >Windows 快速开始</a
                 >
               </li>
@@ -1478,7 +1249,6 @@ openclaude"
                   href="https://github.com/Twigpine/openclaude/blob/main/docs/quick-start-mac-linux.md"
                   target="_blank"
                   rel="noopener"
-                  class="hover:text-white transition"
                   >macOS / Linux</a
                 >
               </li>
@@ -1487,7 +1257,6 @@ openclaude"
                   href="https://github.com/Twigpine/openclaude/blob/main/docs/advanced-setup.md"
                   target="_blank"
                   rel="noopener"
-                  class="hover:text-white transition"
                   >高级安装</a
                 >
               </li>
@@ -1496,21 +1265,17 @@ openclaude"
                   href="https://github.com/Twigpine/openclaude/blob/main/ANDROID_INSTALL.md"
                   target="_blank"
                   rel="noopener"
-                  class="hover:text-white transition"
                   >Android 安装</a
                 >
               </li>
             </ul>
           </div>
+
           <div>
-            <h4 class="font-semibold text-white mb-3 text-sm">资源</h4>
-            <ul class="space-y-2 text-sm">
+            <h4>资源</h4>
+            <ul class="space-y-2.5 text-sm">
               <li>
-                <a
-                  href="https://github.com/Twigpine/openclaude"
-                  target="_blank"
-                  rel="noopener"
-                  class="hover:text-white transition"
+                <a href="https://github.com/Twigpine/openclaude" target="_blank" rel="noopener"
                   >GitHub 仓库</a
                 >
               </li>
@@ -1519,25 +1284,16 @@ openclaude"
                   href="https://explorer.twigpine.com/repos/z6MkqDnb7Siv3Cwj7pGJq4T5EsUisECqR8KpnDLwcaZq5TPr/openclaude"
                   target="_blank"
                   rel="noopener"
-                  class="hover:text-white transition"
                   >Twigpine 镜像</a
                 >
               </li>
               <li>
-                <a
-                  href="https://github.com/Twigpine/openclaude/tags"
-                  target="_blank"
-                  rel="noopener"
-                  class="hover:text-white transition"
+                <a href="https://github.com/Twigpine/openclaude/tags" target="_blank" rel="noopener"
                   >发布版本</a
                 >
               </li>
               <li>
-                <a
-                  href="https://openclaude.twigpine.com/docs/"
-                  target="_blank"
-                  rel="noopener"
-                  class="hover:text-white transition"
+                <a href="https://openclaude.twigpine.com/docs/" target="_blank" rel="noopener"
                   >官方文档</a
                 >
               </li>
@@ -1546,7 +1302,6 @@ openclaude"
                   href="https://openclaude.twigpine.com/docs/providers/"
                   target="_blank"
                   rel="noopener"
-                  class="hover:text-white transition"
                   >提供商列表</a
                 >
               </li>
@@ -1555,21 +1310,20 @@ openclaude"
                   href="https://www.npmjs.com/package/@twigpine/openclaude"
                   target="_blank"
                   rel="noopener"
-                  class="hover:text-white transition"
                   >npm 包</a
                 >
               </li>
             </ul>
           </div>
+
           <div>
-            <h4 class="font-semibold text-white mb-3 text-sm">社区</h4>
-            <ul class="space-y-2 text-sm">
+            <h4>社区</h4>
+            <ul class="space-y-2.5 text-sm">
               <li>
                 <a
                   href="https://github.com/Twigpine/openclaude/discussions"
                   target="_blank"
                   rel="noopener"
-                  class="hover:text-white transition"
                   >Discussions</a
                 >
               </li>
@@ -1578,7 +1332,6 @@ openclaude"
                   href="https://github.com/Twigpine/openclaude/issues"
                   target="_blank"
                   rel="noopener"
-                  class="hover:text-white transition"
                   >Issues</a
                 >
               </li>
@@ -1587,7 +1340,6 @@ openclaude"
                   href="https://github.com/Twigpine/openclaude/blob/main/SECURITY.md"
                   target="_blank"
                   rel="noopener"
-                  class="hover:text-white transition"
                   >安全策略</a
                 >
               </li>
@@ -1596,7 +1348,6 @@ openclaude"
                   href="https://github.com/Twigpine/openclaude/blob/main/LICENSE"
                   target="_blank"
                   rel="noopener"
-                  class="hover:text-white transition"
                   >MIT License</a
                 >
               </li>
@@ -1605,10 +1356,10 @@ openclaude"
         </div>
 
         <div
-          class="pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-4 text-xs"
+          class="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/[0.06] pt-6 text-[0.6875rem] md:flex-row"
         >
           <p>© 2026 OpenClaude. 独立社区项目，与 Anthropic 无关联。</p>
-          <p class="text-neutral-500">"Claude" 与 "Claude Code" 是 Anthropic PBC 的商标。</p>
+          <p class="text-neutral-600">"Claude" 与 "Claude Code" 是 Anthropic PBC 的商标。</p>
         </div>
       </div>
     </footer>
